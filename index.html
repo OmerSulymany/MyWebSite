@@ -153,6 +153,7 @@ footer{border-top:1px solid var(--line);background:var(--soft);padding-bottom:3r
 .statement{font-weight:600;text-decoration:underline;text-underline-offset:.24em;white-space:nowrap}
 .bottom{border-top:1px solid var(--line);padding-block:1.35rem;font-size:1rem;color:var(--muted)}
 .bottom small{font-size:.94rem}
+.sales-policy-footer{padding-block:0 1.35rem;color:var(--muted);text-align:center;font-size:1rem}.sales-policy-footer a{text-decoration:underline;text-underline-offset:.15em}
 .floaters{position:fixed;inset:auto 0 calc(1.25rem + env(safe-area-inset-bottom));z-index:20;display:flex;justify-content:space-between;direction:ltr;padding-inline:clamp(14px,1.65vw,32px);pointer-events:none}
 .float{position:relative;width:3.25rem;height:3.25rem;color:white;pointer-events:auto;box-shadow:0 5px 20px #01091644,inset 0 1px 0 #ffffff2e;border:1px solid #ffffff52}
 .float .ic{width:2.05rem;height:2.05rem}
@@ -919,6 +920,7 @@ dialog>.btn{width:100%}
  <div id="shop" class="page wrap subpage">
   <div class="sec-head"><p class="eyebrow">חנות ציוד</p><h1 tabindex="-1">מחשבים וציוד תקשורת</h1>
   <p>בחרו מוצר כדי לברר מחיר וזמינות בוואטסאפ. אפשר גם <a href="tel:+972526536732">להתקשר לעומר</a>.</p></div>
+  <div class="note sales-policy" style="margin-top:0;margin-bottom:1.75rem"><svg aria-hidden="true" focusable="false" class="ic"><use href="#i-shield-check"/></svg><div><h2>מדיניות מכירת ציוד</h2><p>העסק עוסק במכירת ציוד מחשוב ללקוחות ואינו מציע שירות לרכישת ציוד מלקוחות, לרבות ציוד משומש או עסקאות טרייד־אין. פנייה לבירור בנושא אינה יוצרת כשלעצמה התחייבות לרכישת ציוד. אין בהבהרה זו כדי לגרוע מזכויות הצרכן לפי דין.</p></div></div>
   <div class="catalog">
    <label class="search"><svg aria-hidden="true" focusable="false" class="ic"><use href="#i-search"/></svg><input type="search" id="query" placeholder="חיפוש מוצר בחנות" aria-label="חיפוש מוצר בחנות" autocomplete="off"><button hidden class="round" id="clear" aria-label="ניקוי החיפוש"><svg aria-hidden="true" focusable="false" class="ic"><use href="#i-x"/></svg></button></label>
    <div id="filters" aria-label="סינון מוצרים לפי קטגוריה" role="group"><button data-category="all" aria-pressed="true">הכול</button><button data-category="pc" aria-pressed="false">מחשבים</button><button data-category="peripheral" aria-pressed="false">ציוד היקפי</button><button data-category="network" aria-pressed="false">תקשורת</button><button data-category="storage" aria-pressed="false">אחסון</button><button data-category="accessory" aria-pressed="false">אביזרים</button></div>
@@ -966,6 +968,7 @@ dialog>.btn{width:100%}
   <nav aria-label="קישורים בתחתית האתר"><a href="#home">ראשי</a><a href="#services">שירותים</a><a href="#remote">תמיכה מרחוק</a><a href="#software">תוכנות</a><a href="#shop">חנות</a><a href="#contact">יצירת קשר</a></nav>
   <a class="statement" href="#accessibility"><svg class="ic a11y-icon universal" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="12" stroke-width="1.65"/><circle cx="14" cy="8" r="2.05" fill="currentColor" stroke="none"/><path d="M7.2 11.4q6.8 2.1 13.6 0M14 13v3.1l-3.55 5.8m3.55-5.8 3.55 5.8" stroke-width="2.35"/></svg>הצהרת נגישות</a>
  </div>
+ <div class="wrap sales-policy-footer"><p>מכירת ציוד מחשוב בלבד – ללא רכישת ציוד מלקוחות או טרייד־אין. <a href="#shop">פרטים בחנות</a>.</p></div>
  <div class="wrap bottom">
   <small>© 2026 עומר מחשבים ותקשורת</small>
   <a href="tel:+972526536732" dir="ltr">052-6536732</a>
